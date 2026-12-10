@@ -1,0 +1,11 @@
+{
+  "mean": [0.590243, 0.590243, 0.590243],
+  "std": [0.480388, 0.480388, 0.480388],
+  "input_size": 128,
+  "color_mode": "RGB",
+  "resize": "aspect-preserving LANCZOS resize to fit input size, then pad",
+  "padding": "median border color of the original crop",
+  "tensor_conversion": "ToTensor (values in [0, 1]) then Normalize(mean, std)",
+  "statistics_source": "preparation_of_data.ipynb, computed from 6539 train crops (107,134,976 pixels)",
+  "notes": "All three RGB channels share identical statistics because source PCB images are grayscale replicated to 3 channels. Frozen here so training and inference use exactly the same values."
+}

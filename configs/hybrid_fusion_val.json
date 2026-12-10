@@ -1,0 +1,13 @@
+{
+  "description": "Morphology specialist fusion selected on the validation split only (never on group-test). The morphology topology classifier is far more accurate than the 128px CNN for Short on tight boxes, and complementary for Open; rules are conservative and only override known CNN confusion pairs.",
+  "selected_on": "val",
+  "short_override_from": [
+    "pin-hole",
+    "spur"
+  ],
+  "open_override_from": [
+    "spur",
+    "copper"
+  ],
+  "open_margin": 0.6
+}

@@ -1,0 +1,67 @@
+# Datasets and downloaded archives
+PCBData/
+data/
+datasets/
+downloads/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Generated CNN crops; keep reproducible manifests, not image crops
+cnn_crops/*
+!cnn_crops/*.csv
+
+# Generated registration data and all experiment output, except the adopted CNN
+surf_outputs/
+outputs/*
+!outputs/cnn/
+outputs/cnn/*
+!outputs/cnn/best_model.pth
+outputs/experiments/
+outputs/**/candidate_crops/
+outputs/**/visualizations/
+outputs/**/evaluation/
+outputs/**/best_model.pth
+!outputs/cnn/best_model.pth
+
+# Logs, caches, build artifacts, and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.py[cod]
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+local_config.py
+local_settings.json
+
+# Notebook checkpoints and editor/OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

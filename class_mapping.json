@@ -1,0 +1,21 @@
+{
+  "class_to_idx": {
+    "copper": 0,
+    "mousebite": 1,
+    "no_defect": 2,
+    "open": 3,
+    "pin-hole": 4,
+    "short": 5,
+    "spur": 6
+  },
+  "idx_to_class": {
+    "0": "copper",
+    "1": "mousebite",
+    "2": "no_defect",
+    "3": "open",
+    "4": "pin-hole",
+    "5": "short",
+    "6": "spur"
+  },
+  "notes": "Training indices are defined by class_name (lowercase). The manifest class_id column uses the original PCBData label numbering and MUST NOT be used for training labels."
+}
