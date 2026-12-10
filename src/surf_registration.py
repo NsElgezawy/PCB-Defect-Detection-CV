@@ -1,7 +1,7 @@
 """Batch SURF registration for the group-disjoint test set.
 
 This module reuses the SURF registration implementation from
-``SURF_Registration.ipynb`` exactly (same constants and functions) but runs it
+``notebooks/SURF_Registration.ipynb`` exactly (same constants and functions) but runs it
 over every image in the group-disjoint test split, writing one output folder per
 sample that ``src/evaluate_morph.py`` can consume.
 
@@ -33,7 +33,7 @@ from mahotas.features import surf as mahotas_surf
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # ---------------------------------------------------------------------------
-# SURF configuration (identical to SURF_Registration.ipynb)
+# SURF configuration (identical to notebooks/SURF_Registration.ipynb)
 # ---------------------------------------------------------------------------
 SURF_THRESHOLD = 0.1
 MAX_POINTS = 1500
@@ -52,7 +52,7 @@ LOGGER = logging.getLogger("surf_registration")
 
 
 # ---------------------------------------------------------------------------
-# Registration functions (copied from SURF_Registration.ipynb)
+# Registration functions (copied from notebooks/SURF_Registration.ipynb)
 # ---------------------------------------------------------------------------
 def to_gray_u8(image):
     image = np.asarray(image)

@@ -1,6 +1,6 @@
 """CNN model development and training for PCB defect crop classification.
 
-This module reuses the preprocessing defined in ``preparation_of_data.ipynb``
+This module reuses the preprocessing defined in ``notebooks/preparation_of_data.ipynb``
 exactly:
 
 * RGB input resized (aspect preserving) to 128x128 with LANCZOS, then padded
@@ -111,7 +111,7 @@ def set_seed(seed: int) -> None:
 
 
 # ---------------------------------------------------------------------------
-# Preprocessing (copied from preparation_of_data.ipynb)
+# Preprocessing (copied from notebooks/preparation_of_data.ipynb)
 # ---------------------------------------------------------------------------
 def estimate_background_color(img: Image.Image) -> Tuple[int, int, int]:
     """Median color of the image border, used as padding background."""

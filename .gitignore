@@ -65,3 +65,6 @@ local_settings.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# Office temporary files
+~$*.docx

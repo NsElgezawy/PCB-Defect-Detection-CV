@@ -1,0 +1,65 @@
+PCB-Defect-Detection-CV/
+|-- cnn_crops/
+|   |-- group_test/
+|   |   |-- copper/
+|   |   |-- mousebite/
+|   |   |-- no_defect/
+|   |   |-- open/
+|   |   |-- pin-hole/
+|   |   |-- short/
+|   |   `-- spur/
+|   |-- train/
+|   |   `-- ... (crop images omitted)
+|   |-- val/
+|   |   `-- ... (crop images omitted)
+|   |-- cnn_manifest.csv
+|   |-- cnn_manifest_clean.csv
+|   `-- crops_manifest.csv
+|-- configs/
+|   `-- hybrid_fusion_val.json
+|-- docs/
+|   |-- PROJECT_STRUCTURE.docx
+|   `-- PROJECT_STRUCTURE.txt
+|-- notebooks/
+|   |-- preparation_of_data.ipynb
+|   `-- SURF_Registration.ipynb
+|-- outputs/
+|   `-- ... (generated experiments, crops, models and logs omitted)
+|-- PCBData/
+|   `-- ... (dataset images and annotations omitted)
+|-- reports/
+|   |-- CNN_DATASET_AUDIT_REPORT.md
+|   |-- CNN_FINETUNING_REPORT.md
+|   |-- HYBRID_ERROR_ANALYSIS_AFTER_FIX.md
+|   |-- HYBRID_ERROR_ANALYSIS_REPORT.md
+|   |-- HYBRID_FIX_CHANGELOG.md
+|   |-- HYBRID_GROUP_TEST_FIXED_EVALUATION.md
+|   |-- HYBRID_PIPELINE_EVALUATION_REPORT.md
+|   |-- HYBRID_RESIDUAL_ERROR_ANALYSIS.md
+|   |-- HYBRID_RESIDUAL_FIX_REPORT.md
+|   `-- HYBRID_ROOT_CAUSE_AND_FIX_REPORT.md
+|-- src/
+|   |-- __init__.py
+|   |-- analyze_hybrid_errors.py
+|   |-- evaluate_cnn.py
+|   |-- evaluate_hybrid.py
+|   |-- evaluate_morph.py
+|   |-- finetune_cnn_candidates.py
+|   |-- generate_morph_candidates.py
+|   |-- integrate_cnn.py
+|   |-- morphological_detector.py
+|   |-- run_morph_group_test.py
+|   |-- surf_registration.py
+|   `-- train_cnn.py
+|-- surf_outputs/
+|   `-- ... (generated registration files omitted)
+|-- tests/
+|   `-- test_hybrid_fix.py
+|-- .gitignore
+|-- class_mapping.json
+|-- LICENSE
+|-- normalization.json
+|-- README.md
+|-- requirements.txt
+|-- test_manifest.csv
+`-- trainval_manifest.csv

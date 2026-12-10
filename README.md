@@ -44,14 +44,15 @@ configs/                         Validation-selected hybrid fusion policy
 src/                             Registration, morphology, CNN, and evaluation code
 tests/                           Lightweight regression tests
 reports/                         Versioned experiment and decision reports
+docs/                            Local project-structure documentation
 cnn_crops/*.csv                  CNN crop manifests (crops are generated and ignored)
 test_manifest.csv                Image/annotation paths for test-style samples
 trainval_manifest.csv            Image/annotation paths for train/validation-style samples
 class_mapping.json               CNN class-index mapping
 normalization.json               Frozen CNN preprocessing statistics
 outputs/cnn/best_model.pth       Adopted original CNN checkpoint
-SURF_Registration.ipynb          Registration exploration notebook
-preparation_of_data.ipynb        Dataset-preparation notebook
+notebooks/SURF_Registration.ipynb          Registration exploration notebook
+notebooks/preparation_of_data.ipynb        Dataset-preparation notebook
 ```
 
 Generated data is deliberately not versioned: `PCBData/`, crop images, registration artifacts, logs, evaluation outputs, and experimental outputs are all excluded by `.gitignore`.
